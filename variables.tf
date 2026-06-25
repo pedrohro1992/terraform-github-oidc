@@ -19,11 +19,9 @@ variable "role_name" {
 variable "state_bucket_arn" {
   description = "ARN of the S3 bucket for Terraform state"
   type        = string
-  default = "arn:aws:s3:::pedrin-clabs-tfmodule-kk1"
 }
 
 variable "lock_table_arn" {
   description = "ARN of the DynamoDB table for Terraform state locking"
   type        = string
-  default = "arn:aws:dynamodb:us-east-1:178076226718:table/pedrin-clterraform-locks"
 }
